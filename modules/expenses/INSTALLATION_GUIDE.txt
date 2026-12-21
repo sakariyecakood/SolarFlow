@@ -1,0 +1,62 @@
+SOLARFLOW NATIVE — EXPENSES RBAC COMPLETE BATCH
+=================================================
+
+This ZIP contains all 9 Expenses PHP files:
+common.php, create.php, add_payment.php, categories.php, delete.php,
+edit.php, index.php, payments.php, view.php.
+
+INSTALLATION
+------------
+1. BACK UP this folder first:
+   C:\xampp\htdocs\solarflow_native\modules\expenses\
+
+2. Extract all 9 PHP files from this ZIP.
+
+3. Replace the matching files in:
+   C:\xampp\htdocs\solarflow_native\modules\expenses\
+
+4. No SQL import is required. No database records are changed by installation.
+
+PERMISSIONS
+-----------
+Uses only the existing permission keys:
+- expenses.view
+- expenses.manage
+
+All pages using common.php require expenses.view.
+Create, edit, delete, add-payment and category POST actions require
+expenses.manage. View-only users can still review expenses, categories
+and payment history, but management controls are hidden.
+
+FINANCIAL SAFETY
+----------------
+- Delete endpoint refuses to delete an expense with payment history.
+- Edit endpoint recalculates paid total inside a transaction and will not
+  allow the expense total to be reduced below the amount already paid.
+- Expense details page is read-only; it no longer updates the database
+  merely because a user opens the page.
+- Payment history remains the source for displayed paid/due/status totals.
+
+SYNTAX CHECK (Windows CMD)
+--------------------------
+cd /d C:\xampp\htdocs\solarflow_native
+
+C:\xampp\php\php.exe -l modules\expenses\common.php
+C:\xampp\php\php.exe -l modules\expenses\create.php
+C:\xampp\php\php.exe -l modules\expenses\add_payment.php
+C:\xampp\php\php.exe -l modules\expenses\categories.php
+C:\xampp\php\php.exe -l modules\expenses\delete.php
+C:\xampp\php\php.exe -l modules\expenses\edit.php
+C:\xampp\php\php.exe -l modules\expenses\index.php
+C:\xampp\php\php.exe -l modules\expenses\payments.php
+C:\xampp\php\php.exe -l modules\expenses\view.php
+
+If PHP is installed in another location, use the PHP executable configured
+in your XAMPP installation.
+
+TESTING
+-------
+First test with Super Admin and then a view-only user. Do not submit real
+expense, payment, delete, or category changes just to test permissions.
+Use direct GET URLs to confirm a view-only user receives access denied on
+create.php, edit.php, add_payment.php and delete.php (delete is POST-only).

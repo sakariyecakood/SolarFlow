@@ -1,0 +1,15 @@
+/config/database.local.php
+.env
+.env.*
+!.env.example
+*.sql
+!/database/solarflow_schema.sql
+*.bak
+*.log
+/vendor/
+/node_modules/
+/uploads/
+/storage/
+/cache/
+.DS_Store
+Thumbs.db
