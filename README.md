@@ -1,10 +1,10 @@
 # SolarFlow
 ### Solar Company Management System
 
-SolarFlow is a bilingual web-based management system designed to demonstrate how the daily operations of a solar energy company can be managed through one centralized application.
+SolarFlow is a web-based management system with English and Somali language support. Translation coverage may vary across modules. It demonstrates how the daily operations of a solar energy company can be managed through one centralized application.
 
 **Project type:** Professional Software Development Portfolio Project  
-**Interface languages:** English and Somali  
+**Interface languages:** English and Somali (translation coverage varies by module)
 **Platform:** Web application with Progressive Web App (PWA) support
 
 ## Key Features
@@ -67,4 +67,4 @@ See [FINAL_QA_REPORT.md](FINAL_QA_REPORT.md) for the current QA summary.
 ## Developer
 
 **Developed by:** Sakariye Cakood  
-**Project:** SolarFlow – Solar Company Management System
+**Project:** SolarFlow - Solar Company Management System
